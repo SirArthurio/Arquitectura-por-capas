@@ -5,10 +5,10 @@
   "type": "module",
   "homepage": "https//SirArthurio.github.io/Arquitectura-por-capas",
   "scripts": {
-    "predeploy":"npm run build",
-    "deploy":"gh-pages -d dist",
-    "dev": "vite",
-    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
